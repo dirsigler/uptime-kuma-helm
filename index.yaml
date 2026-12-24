@@ -3,6 +3,23 @@ entries:
   uptime-kuma:
   - apiVersion: v2
     appVersion: 2.5.0
+    created: "2026-12-24T20:42:40.895819225Z"
+    description: A self-hosted Monitoring tool like "Uptime-Robot".
+    digest: 92dfdd6f82635a59fe66c69b877e589d4f67435f62e2d0cc977e108c6d2db130
+    home: https://github.com/dirsigler/uptime-kuma-helm
+    icon: https://raw.githubusercontent.com/louislam/uptime-kuma/master/public/icon.png
+    maintainers:
+    - email: dennis@irsigler.dev
+      name: dirsigler
+    name: uptime-kuma
+    sources:
+    - https://github.com/louislam/uptime-kuma
+    type: application
+    urls:
+    - https://github.com/dirsigler/uptime-kuma-helm/releases/download/uptime-kuma-4.3.0/uptime-kuma-4.3.0.tgz
+    version: 4.3.0
+  - apiVersion: v2
+    appVersion: 2.5.0
     created: "2026-08-13T12:41:52.273116562Z"
     description: A self-hosted Monitoring tool like "Uptime-Robot".
     digest: 0ded713fbe6842d6d8d993353611cbc1eb47ff6b813cd77f0e215a3d0462b885
@@ -1395,4 +1412,4 @@ entries:
     urls:
     - https://github.com/dirsigler/uptime-kuma-helm/releases/download/uptime-kuma-0.1.0/uptime-kuma-0.1.0.tgz
     version: 0.1.0
-generated: "2026-08-13T12:41:52.273276437Z"
+generated: "2026-12-24T20:42:40.896224876Z"
